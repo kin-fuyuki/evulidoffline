@@ -1,0 +1,15 @@
+
+{
+    "database": {
+        "host": "localhost",
+        "port": 5432,
+        "name": "char_archive",
+        "user": "postgres",
+        "password": ""
+    },
+    "paths": {
+        "archive": "/path/to/archive",
+        "images": "/path/to/archive/hashed-data/"
+    }
+}
+
